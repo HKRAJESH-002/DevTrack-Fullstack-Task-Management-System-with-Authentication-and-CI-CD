@@ -1,0 +1,58 @@
+# ======================
+# NODE MODULES
+# ======================
+node_modules/
+
+# ======================
+# ENV FILES (VERY IMPORTANT)
+# ======================
+.env
+.env.local
+.env.*.local
+
+# ======================
+# LOG FILES
+# ======================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ======================
+# BUILD FILES
+# ======================
+dist/
+build/
+
+# ======================
+# OS FILES
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# VITE FILES
+# ======================
+frontend/node_modules/
+frontend/dist/
+
+# ======================
+# BACKEND FILES
+# ======================
+backend/node_modules/
+
+# ======================
+# DOCKER
+# ======================
+Dockerfile
+.dockerignore
+
+# ======================
+# IDE FILES
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# TEST COVERAGE
+# ======================
+coverage/
